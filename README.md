@@ -4,6 +4,10 @@
 Copies the selected bars of one instrument into other parts as cue notes.
 Small, silent, and without touching anything that is already in those bars.
 
+**Installation:** put ***copy_as_cue.qml*** in _Documents/MuseScore4/Plugins_, then enable it under _Plugins_ → _Manage plugins_.
+
+**Features**
+
 * **Empty bars:** the cue goes on one side of the staff and the bar rest on the other, with the bar number at the rest. The count continues from the rests before it (e.g. 13-bar rest → 14, 15, 16…).
 * **Bars with content:** slashes and notes stay as they are, and the cue goes above or below as rhythm only. You can choose real pitches instead. If existing notes would change, the plugin cancels the whole copy.
 * **Clef:** the tickbox is on by default. Unticked, the cue is written at the correct pitch in the part's own clef.
